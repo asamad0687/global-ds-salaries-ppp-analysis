@@ -1,0 +1,536 @@
+experience_level,job_title,salary_in_usd,company_location,cost_of_living_index,adj_salary
+MI (Mid-level),Data Scientist,79833,Germany,44,181438.63636363638
+SE (Senior-level),Machine Learning Scientist,260000,Japan,30.4,855263.1578947369
+SE (Senior-level),Big Data Engineer,109024,United Kingdom,47.1,231473.46072186838
+SE (Senior-level),Machine Learning Engineer,150000,United States,56.6,265017.667844523
+EN (Entry-level),Data Analyst,72000,United States,56.6,127208.48056537102
+SE (Senior-level),Lead Data Scientist,190000,United States,56.6,335689.04593639576
+MI (Mid-level),Data Scientist,35735,Hungary,27.1,131863.46863468635
+MI (Mid-level),Business Data Analyst,135000,United States,56.6,238515.90106007067
+SE (Senior-level),Lead Data Engineer,125000,New Zealand,46,271739.1304347826
+EN (Entry-level),Data Scientist,51321,France,43.2,118798.61111111111
+MI (Mid-level),Data Scientist,40481,India,13.7,295481.75182481756
+EN (Entry-level),Data Scientist,39916,France,43.2,92398.14814814815
+MI (Mid-level),Lead Data Analyst,87000,United States,56.6,153710.24734982333
+MI (Mid-level),Data Analyst,85000,United States,56.6,150176.67844522969
+MI (Mid-level),Data Analyst,8000,Pakistan,11.1,72072.07207207207
+EN (Entry-level),Data Engineer,41689,Japan,30.4,137134.86842105264
+SE (Senior-level),Big Data Engineer,114047,United Kingdom,47.1,242138.0042462845
+EN (Entry-level),Data Science Consultant,5707,India,13.7,41656.93430656935
+MI (Mid-level),Lead Data Engineer,56000,United States,56.6,98939.9293286219
+MI (Mid-level),Machine Learning Engineer,43331,China,22.4,193441.9642857143
+MI (Mid-level),Product Data Analyst,6072,India,13.7,44321.16788321168
+SE (Senior-level),Data Engineer,47899,Greece,33.2,144274.09638554216
+MI (Mid-level),BI Data Analyst,98000,United States,56.6,173144.87632508832
+MI (Mid-level),Lead Data Scientist,115000,United Arab Emirates,48.9,235173.82413087934
+EX (Executive-level),Director of Data Science,325000,United States,56.6,574204.9469964664
+EN (Entry-level),Research Scientist,42000,Netherlands,48.9,85889.57055214724
+SE (Senior-level),Data Engineer,33511,Mexico,28.4,117996.47887323945
+EN (Entry-level),Business Data Analyst,100000,United States,56.6,176678.445229682
+SE (Senior-level),Machine Learning Manager,117104,Canada,49.6,236096.7741935484
+MI (Mid-level),Data Engineering Manager,59303,Germany,44,134779.54545454544
+EN (Entry-level),Big Data Engineer,70000,United States,56.6,123674.91166077739
+SE (Senior-level),Data Scientist,68428,United States,56.6,120897.52650176678
+MI (Mid-level),Research Scientist,450000,United States,56.6,795053.0035335689
+MI (Mid-level),Data Analyst,46759,France,43.2,108238.42592592591
+MI (Mid-level),Data Engineer,74130,Austria,44.7,165838.92617449662
+MI (Mid-level),Data Science Consultant,103000,United States,56.6,181978.79858657243
+EN (Entry-level),Machine Learning Engineer,250000,United States,56.6,441696.1130742049
+EN (Entry-level),Data Analyst,10000,Nigeria,27,37037.03703703704
+EN (Entry-level),Machine Learning Engineer,138000,United States,56.6,243816.25441696114
+MI (Mid-level),Data Scientist,45760,United States,56.6,80848.05653710247
+EX (Executive-level),Data Engineering Manager,79833,Spain,35.6,224250
+MI (Mid-level),Machine Learning Infrastructure Engineer,50180,Portugal,35,143371.42857142858
+MI (Mid-level),Data Engineer,106000,United States,56.6,187279.1519434629
+MI (Mid-level),Data Engineer,112872,United Kingdom,47.1,239643.3121019108
+EN (Entry-level),ML Engineer,15966,Germany,44,36286.36363636364
+MI (Mid-level),Data Scientist,76958,United Kingdom,47.1,163392.78131634818
+SE (Senior-level),Data Engineer,188000,United States,56.6,332155.4770318021
+MI (Mid-level),Data Scientist,105000,United States,56.6,185512.36749116608
+MI (Mid-level),Data Engineer,70139,France,43.2,162358.7962962963
+EN (Entry-level),Data Analyst,6072,India,13.7,44321.16788321168
+EN (Entry-level),Data Analyst,91000,United States,56.6,160777.3851590106
+EN (Entry-level),AI Scientist,45896,Denmark,50.2,91426.29482071713
+EN (Entry-level),Data Engineer,54742,Germany,44,124413.63636363637
+SE (Senior-level),Computer Vision Engineer,60000,United States,56.6,106007.0671378092
+SE (Senior-level),Principal Data Scientist,148261,Germany,44,336956.8181818182
+MI (Mid-level),Data Scientist,38776,Spain,35.6,108921.34831460673
+MI (Mid-level),Data Scientist,118000,United States,56.6,208480.56537102474
+SE (Senior-level),Data Scientist,120000,United States,56.6,212014.1342756184
+MI (Mid-level),Data Scientist,138350,United States,56.6,244434.62897526502
+MI (Mid-level),Data Engineer,110000,United States,56.6,194346.2897526502
+MI (Mid-level),Data Engineer,130800,United States,56.6,231095.406360424
+EN (Entry-level),Data Scientist,21669,Italy,38.5,56283.11688311688
+SE (Senior-level),Data Scientist,412000,United States,56.6,727915.1943462897
+SE (Senior-level),Machine Learning Engineer,45618,Croatia,30.3,150554.45544554453
+EN (Entry-level),Data Scientist,62726,Germany,44,142559.0909090909
+EN (Entry-level),Data Scientist,49268,Germany,44,111972.72727272728
+SE (Senior-level),Data Science Manager,190200,United States,56.6,336042.4028268551
+EN (Entry-level),Data Scientist,105000,United States,56.6,185512.36749116608
+SE (Senior-level),Data Scientist,91237,Austria,44.7,204109.61968680087
+MI (Mid-level),Data Scientist,62726,Luxembourg,51.9,120859.34489402699
+MI (Mid-level),Data Scientist,42197,France,43.2,97678.24074074074
+EN (Entry-level),Research Scientist,82528,United Kingdom,47.1,175218.68365180466
+EX (Executive-level),BI Data Analyst,150000,United States,56.6,265017.667844523
+EX (Executive-level),Head of Data,235000,United States,56.6,415194.3462897527
+SE (Senior-level),Data Scientist,53192,France,43.2,123129.62962962964
+MI (Mid-level),BI Data Analyst,100000,United States,56.6,176678.445229682
+MI (Mid-level),3D Computer Vision Researcher,5409,India,13.7,39481.75182481752
+MI (Mid-level),ML Engineer,270000,United States,56.6,477031.80212014134
+EN (Entry-level),Data Analyst,80000,United States,56.6,141342.75618374557
+SE (Senior-level),Data Analytics Engineer,79197,Germany,44,179993.18181818182
+MI (Mid-level),Data Engineer,140000,United States,56.6,247349.82332155478
+MI (Mid-level),Applied Data Scientist,54238,Canada,49.6,109350.80645161291
+MI (Mid-level),Machine Learning Engineer,47282,Spain,35.6,132814.60674157305
+EX (Executive-level),Director of Data Science,153667,Poland,29.5,520905.08474576275
+MI (Mid-level),Data Engineer,28476,Poland,29.5,96528.81355932204
+EN (Entry-level),Data Analyst,59102,France,43.2,136810.18518518517
+MI (Mid-level),Data Analytics Engineer,110000,United States,56.6,194346.2897526502
+SE (Senior-level),Lead Data Analyst,170000,United States,56.6,300353.35689045937
+SE (Senior-level),Data Analyst,80000,United States,56.6,141342.75618374557
+SE (Senior-level),Marketing Data Analyst,88654,Denmark,50.2,176601.593625498
+EN (Entry-level),Data Science Consultant,76833,Germany,44,174620.45454545456
+MI (Mid-level),Lead Data Analyst,19609,India,13.7,143131.3868613139
+SE (Senior-level),Lead Data Engineer,276000,United States,56.6,487632.5088339223
+EN (Entry-level),Data Scientist,29751,India,13.7,217160.58394160587
+MI (Mid-level),Cloud Data Engineer,89294,Singapore,72.1,123847.4341192788
+EN (Entry-level),AI Scientist,12000,United States,56.6,21201.413427561838
+MI (Mid-level),Financial Data Analyst,450000,United States,56.6,795053.0035335689
+EN (Entry-level),Computer Vision Software Engineer,70000,United States,56.6,123674.91166077739
+MI (Mid-level),Computer Vision Software Engineer,95746,United States,56.6,169162.5441696113
+MI (Mid-level),Data Analyst,75000,United States,56.6,132508.8339222615
+SE (Senior-level),Data Engineer,150000,United States,56.6,265017.667844523
+MI (Mid-level),BI Data Analyst,36259,United States,56.6,64061.83745583039
+MI (Mid-level),Data Analyst,62000,United States,56.6,109540.63604240282
+MI (Mid-level),Data Scientist,73000,United States,56.6,128975.26501766783
+MI (Mid-level),Data Analyst,51519,United Kingdom,47.1,109382.16560509554
+MI (Mid-level),Research Scientist,187442,Canada,49.6,377907.2580645161
+SE (Senior-level),Data Engineer,115000,United States,56.6,203180.21201413427
+EN (Entry-level),Data Engineer,30428,India,13.7,222102.18978102188
+SE (Senior-level),Machine Learning Engineer,94564,Germany,44,214918.1818181818
+SE (Senior-level),Director of Data Engineering,113476,United Kingdom,47.1,240925.69002123142
+SE (Senior-level),Lead Data Engineer,103160,United Kingdom,47.1,219023.35456475583
+MI (Mid-level),Data Engineer,45391,Netherlands,48.9,92824.1308793456
+EN (Entry-level),Machine Learning Scientist,225000,United States,56.6,397526.50176678447
+MI (Mid-level),Data Scientist,50000,Nigeria,27,185185.1851851852
+MI (Mid-level),Data Science Engineer,40189,Greece,33.2,121051.2048192771
+EN (Entry-level),Data Analyst,90000,United States,56.6,159010.6007067138
+MI (Mid-level),Data Engineer,200000,United States,56.6,353356.890459364
+MI (Mid-level),Big Data Engineer,60000,Romania,24.2,247933.88429752068
+SE (Senior-level),Principal Data Engineer,200000,United States,56.6,353356.890459364
+EN (Entry-level),Data Analyst,50000,United States,56.6,88339.222614841
+EN (Entry-level),Applied Data Scientist,110037,United Kingdom,47.1,233624.20382165606
+EN (Entry-level),Data Analyst,10354,Spain,35.6,29084.26966292135
+MI (Mid-level),Principal Data Scientist,151000,United States,56.6,266784.45229681977
+SE (Senior-level),Machine Learning Scientist,120000,United States,56.6,212014.1342756184
+MI (Mid-level),Data Scientist,9466,India,13.7,69094.8905109489
+EN (Entry-level),Machine Learning Engineer,20000,India,13.7,145985.40145985404
+SE (Senior-level),Lead Data Scientist,40570,India,13.7,296131.3868613139
+EN (Entry-level),Machine Learning Developer,100000,Iraq,18.9,529100.5291005292
+EN (Entry-level),Data Scientist,49646,France,43.2,114921.29629629628
+MI (Mid-level),Applied Machine Learning Scientist,38400,United States,56.6,67844.52296819787
+SE (Senior-level),Computer Vision Engineer,24000,Brazil,19.5,123076.92307692308
+EN (Entry-level),Data Scientist,100000,United States,56.6,176678.445229682
+MI (Mid-level),Data Analyst,90000,United States,56.6,159010.6007067138
+MI (Mid-level),ML Engineer,63711,Japan,30.4,209575.65789473683
+MI (Mid-level),ML Engineer,77364,Japan,30.4,254486.84210526317
+SE (Senior-level),Principal Data Scientist,220000,United States,56.6,388692.5795053004
+EN (Entry-level),Data Scientist,80000,United States,56.6,141342.75618374557
+MI (Mid-level),Data Analyst,135000,United States,56.6,238515.90106007067
+SE (Senior-level),Data Science Manager,240000,United States,56.6,424028.2685512368
+SE (Senior-level),Data Engineering Manager,150000,United States,56.6,265017.667844523
+MI (Mid-level),Data Scientist,82500,United States,56.6,145759.7173144876
+MI (Mid-level),Data Engineer,100000,United States,56.6,176678.445229682
+SE (Senior-level),Machine Learning Engineer,82744,Belgium,41.4,199864.73429951692
+MI (Mid-level),Research Scientist,62649,France,43.2,145020.8333333333
+MI (Mid-level),Data Engineer,90000,United States,56.6,159010.6007067138
+SE (Senior-level),Data Engineering Manager,153000,United States,56.6,270318.0212014134
+SE (Senior-level),Cloud Data Engineer,160000,United States,56.6,282685.51236749114
+SE (Senior-level),Director of Data Science,168000,Japan,30.4,552631.5789473684
+MI (Mid-level),Data Scientist,150000,United States,56.6,265017.667844523
+MI (Mid-level),Data Scientist,75774,Canada,49.6,152770.16129032258
+EN (Entry-level),Data Scientist,13400,Ukraine,17.1,78362.5730994152
+SE (Senior-level),Data Science Manager,144000,United States,56.6,254416.96113074204
+SE (Senior-level),Data Science Engineer,127221,Canada,49.6,256493.9516129032
+MI (Mid-level),Data Scientist,119059,Israel,45.6,261094.29824561402
+MI (Mid-level),Applied Machine Learning Scientist,423000,United States,56.6,747349.8233215548
+SE (Senior-level),Data Analytics Manager,120000,United States,56.6,212014.1342756184
+EN (Entry-level),Machine Learning Engineer,125000,United States,56.6,220848.05653710244
+EX (Executive-level),Head of Data,230000,Russia,20.9,1100478.4688995215
+EX (Executive-level),Head of Data Science,85000,Russia,20.9,406698.56459330145
+MI (Mid-level),Data Engineer,28369,Malta,39.1,72554.98721227622
+EN (Entry-level),Data Science Consultant,63831,Germany,44,145070.45454545456
+EX (Executive-level),Director of Data Science,130026,Germany,44,295513.63636363635
+SE (Senior-level),Data Specialist,165000,United States,56.6,291519.4346289752
+EN (Entry-level),Data Engineer,80000,United States,56.6,141342.75618374557
+EX (Executive-level),Director of Data Science,250000,United States,56.6,441696.1130742049
+EN (Entry-level),BI Data Analyst,55000,United States,56.6,97173.1448763251
+MI (Mid-level),Data Architect,150000,United States,56.6,265017.667844523
+MI (Mid-level),Data Architect,170000,United States,56.6,300353.35689045937
+MI (Mid-level),Data Engineer,82528,United Kingdom,47.1,175218.68365180466
+EN (Entry-level),Data Analyst,60000,United States,56.6,106007.0671378092
+SE (Senior-level),Principal Data Scientist,235000,United States,56.6,415194.3462897527
+SE (Senior-level),Research Scientist,60757,Portugal,35,173591.42857142858
+SE (Senior-level),Data Engineering Manager,174000,United States,56.6,307420.49469964666
+MI (Mid-level),Data Scientist,2859,Mexico,28.4,10066.901408450703
+MI (Mid-level),Data Scientist,40038,Chile,25.7,155789.88326848252
+EN (Entry-level),Machine Learning Engineer,81000,United States,56.6,143109.5406360424
+MI (Mid-level),Data Scientist,5679,United States,56.6,10033.56890459364
+MI (Mid-level),Big Data Engineer,22611,India,13.7,165043.79562043794
+MI (Mid-level),Data Scientist,90734,Germany,44,206213.63636363635
+MI (Mid-level),Data Engineer,26005,United States,56.6,45945.2296819788
+SE (Senior-level),Finance Data Analyst,61896,United Kingdom,47.1,131414.0127388535
+MI (Mid-level),Machine Learning Scientist,12000,Pakistan,11.1,108108.1081081081
+MI (Mid-level),Data Engineer,4000,Iran,17.8,22471.91011235955
+SE (Senior-level),Data Analytics Engineer,50000,United Kingdom,47.1,106157.11252653928
+EX (Executive-level),Data Science Consultant,69741,Spain,35.6,195901.6853932584
+SE (Senior-level),Data Engineer,76833,United Kingdom,47.1,163127.38853503185
+MI (Mid-level),Machine Learning Engineer,74000,Japan,30.4,243421.05263157896
+SE (Senior-level),Data Science Manager,152000,France,43.2,351851.8518518518
+EN (Entry-level),Machine Learning Engineer,21844,Colombia,19.1,114366.49214659685
+MI (Mid-level),Big Data Engineer,18000,Moldova,22.5,80000
+SE (Senior-level),Data Science Manager,174000,United States,56.6,307420.49469964666
+SE (Senior-level),Research Scientist,96113,Canada,49.6,193776.20967741933
+MI (Mid-level),Data Scientist,147000,United States,56.6,259717.31448763248
+EN (Entry-level),BI Data Analyst,9272,Kenya,19.8,46828.28282828283
+SE (Senior-level),Machine Learning Engineer,24342,India,13.7,177678.83211678834
+SE (Senior-level),Data Science Manager,54094,United States,56.6,95572.43816254416
+EN (Entry-level),Data Science Consultant,90000,United States,56.6,159010.6007067138
+MI (Mid-level),Data Scientist,61467,Austria,44.7,137510.06711409395
+SE (Senior-level),Machine Learning Infrastructure Engineer,195000,United States,56.6,344522.96819787985
+MI (Mid-level),Data Scientist,37825,Spain,35.6,106250
+SE (Senior-level),Research Scientist,50000,United States,56.6,88339.222614841
+MI (Mid-level),Data Scientist,160000,United States,56.6,282685.51236749114
+MI (Mid-level),Data Scientist,12901,Brazil,19.5,66158.97435897436
+SE (Senior-level),Machine Learning Engineer,200000,United States,56.6,353356.890459364
+SE (Senior-level),Data Engineer,165000,United States,56.6,291519.4346289752
+MI (Mid-level),Data Engineer,20000,United States,56.6,35335.68904593639
+MI (Mid-level),Machine Learning Engineer,24823,Slovenia,34.9,71126.07449856734
+MI (Mid-level),Research Scientist,56738,France,43.2,131337.96296296295
+MI (Mid-level),Data Engineer,66022,United Kingdom,47.1,140174.09766454351
+EN (Entry-level),Big Data Engineer,5882,Switzerland,74.9,7853.1375166889175
+EN (Entry-level),Machine Learning Engineer,24823,Germany,44,56415.90909090909
+SE (Senior-level),Principal Data Engineer,185000,United States,56.6,326855.1236749116
+EN (Entry-level),Computer Vision Engineer,28609,Denmark,50.2,56990.03984063745
+MI (Mid-level),Machine Learning Engineer,88654,Belgium,41.4,214140.0966183575
+SE (Senior-level),Data Analytics Manager,140000,United States,56.6,247349.82332155478
+MI (Mid-level),Machine Learning Engineer,46597,Poland,29.5,157955.93220338982
+MI (Mid-level),Data Scientist,116914,United Kingdom,47.1,248225.05307855626
+MI (Mid-level),Data Scientist,33808,India,13.7,246773.72262773724
+MI (Mid-level),Data Scientist,56256,United Kingdom,47.1,119439.49044585986
+SE (Senior-level),Machine Learning Scientist,225000,Canada,49.6,453629.0322580645
+EX (Executive-level),Principal Data Scientist,416000,United States,56.6,734982.332155477
+SE (Senior-level),Data Scientist,87738,Canada,49.6,176891.12903225806
+MI (Mid-level),Data Scientist,88654,Germany,44,201486.36363636362
+SE (Senior-level),Data Scientist,135000,United States,56.6,238515.90106007067
+SE (Senior-level),Data Analyst,71786,Canada,49.6,144729.83870967742
+EN (Entry-level),Big Data Engineer,16228,India,13.7,118452.55474452557
+SE (Senior-level),ML Engineer,256000,United States,56.6,452296.8197879859
+SE (Senior-level),Director of Data Engineering,200000,United States,56.6,353356.890459364
+SE (Senior-level),Data Analyst,200000,United States,56.6,353356.890459364
+MI (Mid-level),Data Architect,180000,United States,56.6,318021.2014134276
+MI (Mid-level),Head of Data Science,110000,United States,56.6,194346.2897526502
+MI (Mid-level),Research Scientist,63810,Canada,49.6,128649.19354838709
+MI (Mid-level),Data Scientist,46809,Spain,35.6,131485.95505617978
+EN (Entry-level),Data Scientist,4000,Vietnam,19.2,20833.333333333336
+EN (Entry-level),Data Engineer,21637,India,13.7,157934.30656934308
+SE (Senior-level),Data Scientist,103691,Canada,49.6,209054.43548387097
+MI (Mid-level),Data Analyst,80000,United States,56.6,141342.75618374557
+SE (Senior-level),Data Scientist,165000,United States,56.6,291519.4346289752
+MI (Mid-level),Data Engineer,72212,United Kingdom,47.1,153316.34819532908
+EN (Entry-level),Data Scientist,36643,France,43.2,84821.75925925926
+MI (Mid-level),Data Engineer,12103,Turkey,25.8,46910.85271317829
+SE (Senior-level),Data Engineer,96282,United Kingdom,47.1,204420.3821656051
+SE (Senior-level),Principal Data Analyst,170000,United States,56.6,300353.35689045937
+MI (Mid-level),Data Scientist,115000,United States,56.6,203180.21201413427
+EN (Entry-level),Data Scientist,90000,United States,56.6,159010.6007067138
+EX (Executive-level),Principal Data Engineer,600000,United States,56.6,1060070.671378092
+EN (Entry-level),Data Scientist,28399,India,13.7,207291.97080291974
+MI (Mid-level),Data Analyst,93000,United States,56.6,164310.95406360424
+SE (Senior-level),Big Data Architect,99703,Canada,49.6,201014.11290322582
+SE (Senior-level),Principal Data Scientist,173762,Germany,44,394913.63636363635
+SE (Senior-level),Machine Learning Engineer,185000,United States,56.6,326855.1236749116
+EX (Executive-level),Director of Data Science,141846,Germany,44,322377.27272727276
+MI (Mid-level),Data Scientist,130000,United States,56.6,229681.97879858658
+SE (Senior-level),Data Analyst,63831,Germany,44,145070.45454545456
+MI (Mid-level),Data Scientist,16904,India,13.7,123386.86131386862
+SE (Senior-level),Machine Learning Engineer,66265,India,13.7,483686.1313868613
+MI (Mid-level),Data Scientist,25532,Germany,44,58027.27272727273
+SE (Senior-level),Lead Data Engineer,160000,United States,56.6,282685.51236749114
+MI (Mid-level),Data Engineer,93150,United States,56.6,164575.97173144875
+MI (Mid-level),Data Engineer,111775,United States,56.6,197482.33215547702
+MI (Mid-level),Data Engineer,28016,Turkey,25.8,108589.14728682171
+EN (Entry-level),Data Engineer,65013,Germany,44,147756.81818181818
+EN (Entry-level),Data Engineer,72500,United States,56.6,128091.87279151943
+SE (Senior-level),Computer Vision Engineer,18907,Brazil,19.5,96958.97435897436
+EN (Entry-level),Machine Learning Engineer,85000,Germany,44,193181.81818181818
+SE (Senior-level),Data Scientist,77684,France,43.2,179824.07407407407
+EN (Entry-level),Data Scientist,58000,United States,56.6,102473.49823321553
+SE (Senior-level),AI Scientist,55000,Spain,35.6,154494.3820224719
+SE (Senior-level),Data Scientist,20171,Turkey,25.8,78182.17054263565
+EN (Entry-level),Business Data Analyst,59102,Luxembourg,51.9,113876.6859344894
+MI (Mid-level),Data Engineer,112000,United States,56.6,197879.8586572438
+EN (Entry-level),Research Scientist,100000,China,22.4,446428.5714285715
+MI (Mid-level),Data Engineer,69741,Netherlands,48.9,142619.63190184048
+SE (Senior-level),Staff Data Scientist,105000,United States,56.6,185512.36749116608
+MI (Mid-level),Research Scientist,69999,Czech Republic,33.3,210207.20720720725
+SE (Senior-level),Data Science Manager,94665,India,13.7,690985.4014598541
+SE (Senior-level),Head of Data,102839,Slovenia,34.9,294667.6217765043
+MI (Mid-level),Data Scientist,109000,United States,56.6,192579.50530035334
+MI (Mid-level),Machine Learning Engineer,51064,Italy,38.5,132633.76623376622
+SE (Senior-level),Data Engineer,135000,United States,56.6,238515.90106007067
+SE (Senior-level),Data Analyst,155000,United States,56.6,273851.59010600706
+SE (Senior-level),Data Analyst,120600,United States,56.6,213074.20494699644
+MI (Mid-level),Data Scientist,90000,United States,56.6,159010.6007067138
+MI (Mid-level),Data Engineer,170000,United States,56.6,300353.35689045937
+MI (Mid-level),Data Engineer,150000,United States,56.6,265017.667844523
+SE (Senior-level),Data Analyst,102100,United States,56.6,180388.6925795053
+SE (Senior-level),Data Analyst,84900,United States,56.6,150000
+SE (Senior-level),Data Scientist,136620,United States,56.6,241378.0918727915
+SE (Senior-level),Data Scientist,99360,United States,56.6,175547.703180212
+SE (Senior-level),Data Scientist,117789,United Kingdom,47.1,250082.8025477707
+SE (Senior-level),Data Scientist,104702,United Kingdom,47.1,222297.23991507431
+SE (Senior-level),Data Scientist,146000,United States,56.6,257950.53003533566
+SE (Senior-level),Data Scientist,123000,United States,56.6,217314.48763250883
+EN (Entry-level),Data Engineer,52351,United Kingdom,47.1,111148.61995753716
+SE (Senior-level),Data Analyst,99000,United States,56.6,174911.66077738514
+SE (Senior-level),Data Analyst,116000,United States,56.6,204946.99646643107
+MI (Mid-level),Data Analyst,106260,United States,56.6,187738.51590106005
+MI (Mid-level),Data Analyst,126500,United States,56.6,223498.2332155477
+EX (Executive-level),Data Engineer,242000,United States,56.6,427561.8374558304
+EX (Executive-level),Data Engineer,200000,United States,56.6,353356.890459364
+MI (Mid-level),Data Scientist,65438,United Kingdom,47.1,138934.18259023354
+MI (Mid-level),Data Scientist,39263,United Kingdom,47.1,83360.93418259024
+MI (Mid-level),Data Engineer,78526,United Kingdom,47.1,166721.86836518047
+MI (Mid-level),Data Engineer,52351,United Kingdom,47.1,111148.61995753716
+SE (Senior-level),Data Scientist,165220,United States,56.6,291908.12720848055
+EN (Entry-level),Data Engineer,45807,United Kingdom,47.1,97254.77707006369
+SE (Senior-level),Data Scientist,120160,United States,56.6,212296.81978798585
+SE (Senior-level),Data Analyst,90320,United States,56.6,159575.97173144875
+SE (Senior-level),Data Engineer,181940,United States,56.6,321448.7632508834
+SE (Senior-level),Data Engineer,132320,United States,56.6,233780.9187279152
+SE (Senior-level),Data Engineer,220110,United States,56.6,388886.925795053
+SE (Senior-level),Data Engineer,160080,United States,56.6,282826.8551236749
+SE (Senior-level),Data Scientist,180000,United States,56.6,318021.2014134276
+SE (Senior-level),Data Analyst,124190,United States,56.6,219416.96113074204
+EX (Executive-level),Data Analyst,130000,United States,56.6,229681.97879858658
+EX (Executive-level),Data Analyst,110000,United States,56.6,194346.2897526502
+SE (Senior-level),Data Analyst,170000,United States,56.6,300353.35689045937
+MI (Mid-level),Data Analyst,115500,United States,56.6,204063.6042402827
+SE (Senior-level),Data Analyst,112900,United States,56.6,199469.96466431094
+SE (Senior-level),Data Engineer,165400,United States,56.6,292226.14840989397
+MI (Mid-level),Data Analyst,167000,United States,56.6,295053.0035335689
+SE (Senior-level),Data Engineer,243900,United States,56.6,430918.72791519435
+SE (Senior-level),Data Analyst,136600,United States,56.6,241342.75618374557
+SE (Senior-level),Data Analyst,109280,United States,56.6,193074.20494699644
+SE (Senior-level),Data Engineer,128875,United States,56.6,227694.34628975263
+SE (Senior-level),Data Engineer,93700,United States,56.6,165547.703180212
+EX (Executive-level),Head of Data Science,224000,United States,56.6,395759.7173144876
+EX (Executive-level),Head of Data Science,167875,United States,56.6,296598.9399293286
+EX (Executive-level),Analytics Engineer,175000,United States,56.6,309187.27915194345
+SE (Senior-level),Data Engineer,156600,United States,56.6,276678.44522968197
+SE (Senior-level),Data Engineer,108800,United States,56.6,192226.148409894
+SE (Senior-level),Data Scientist,95550,United States,56.6,168816.25441696114
+SE (Senior-level),Data Engineer,113000,United States,56.6,199646.64310954063
+SE (Senior-level),Data Analyst,135000,United States,56.6,238515.90106007067
+SE (Senior-level),Data Science Manager,161342,United States,56.6,285056.5371024735
+SE (Senior-level),Data Science Manager,137141,United States,56.6,242298.58657243816
+SE (Senior-level),Data Scientist,167000,United States,56.6,295053.0035335689
+SE (Senior-level),Data Engineer,78526,United Kingdom,47.1,166721.86836518047
+SE (Senior-level),Data Engineer,65438,United Kingdom,47.1,138934.18259023354
+SE (Senior-level),Data Scientist,150000,United States,56.6,265017.667844523
+SE (Senior-level),Data Scientist,211500,United States,56.6,373674.9116607774
+SE (Senior-level),Data Architect,192400,Canada,49.6,387903.22580645164
+SE (Senior-level),Data Architect,90700,Canada,49.6,182862.90322580643
+SE (Senior-level),Data Analyst,130000,Canada,49.6,262096.7741935484
+SE (Senior-level),Data Analyst,61300,Canada,49.6,123588.70967741935
+SE (Senior-level),Data Engineer,160000,United States,56.6,282685.51236749114
+SE (Senior-level),Data Scientist,138600,United States,56.6,244876.32508833922
+SE (Senior-level),Data Engineer,136000,United States,56.6,240282.68551236746
+MI (Mid-level),Data Analyst,58000,United States,56.6,102473.49823321553
+EX (Executive-level),Analytics Engineer,135000,United States,56.6,238515.90106007067
+SE (Senior-level),Data Scientist,170000,United States,56.6,300353.35689045937
+SE (Senior-level),Machine Learning Engineer,189650,United States,56.6,335070.67137809185
+SE (Senior-level),Machine Learning Engineer,164996,United States,56.6,291512.36749116605
+MI (Mid-level),ETL Developer,54957,Greece,33.2,165533.13253012046
+EX (Executive-level),Lead Data Engineer,118187,Canada,49.6,238280.24193548385
+SE (Senior-level),Data Analyst,132000,United States,56.6,233215.5477031802
+SE (Senior-level),Data Architect,208775,United States,56.6,368860.42402826855
+SE (Senior-level),Data Architect,147800,United States,56.6,261130.74204946996
+SE (Senior-level),Data Engineer,136994,United States,56.6,242038.86925795054
+SE (Senior-level),Data Engineer,101570,United States,56.6,179452.296819788
+SE (Senior-level),Data Analyst,128875,United States,56.6,227694.34628975263
+SE (Senior-level),Data Analyst,93700,United States,56.6,165547.703180212
+EX (Executive-level),Head of Machine Learning,79039,India,13.7,576927.0072992701
+EN (Entry-level),Machine Learning Engineer,37300,United Kingdom,47.1,79193.20594479829
+SE (Senior-level),Data Analyst,164000,United States,56.6,289752.65017667843
+SE (Senior-level),Data Engineer,155000,United States,56.6,273851.59010600706
+MI (Mid-level),Machine Learning Engineer,124333,United Kingdom,47.1,263976.64543524414
+MI (Mid-level),Machine Learning Engineer,98158,United Kingdom,47.1,208403.39702760085
+MI (Mid-level),AI Scientist,120000,United States,56.6,212014.1342756184
+SE (Senior-level),Data Analytics Manager,145000,United States,56.6,256183.74558303886
+SE (Senior-level),Data Analytics Manager,105400,United States,56.6,186219.0812720848
+MI (Mid-level),Machine Learning Engineer,87932,Germany,44,199845.45454545456
+MI (Mid-level),Data Engineer,117789,United Kingdom,47.1,250082.8025477707
+SE (Senior-level),Data Scientist,215300,United States,56.6,380388.69257950527
+SE (Senior-level),Data Scientist,158200,United States,56.6,279505.30035335687
+SE (Senior-level),Data Engineer,209100,United States,56.6,369434.628975265
+SE (Senior-level),Data Engineer,154600,United States,56.6,273144.8763250884
+SE (Senior-level),Data Analyst,115934,United States,56.6,204830.3886925795
+SE (Senior-level),Data Analyst,81666,United States,56.6,144286.21908127208
+SE (Senior-level),Data Engineer,175000,United States,56.6,309187.27915194345
+MI (Mid-level),Data Engineer,98158,United Kingdom,47.1,208403.39702760085
+SE (Senior-level),Data Engineer,183600,United States,56.6,324381.6254416961
+MI (Mid-level),Data Analyst,52351,United Kingdom,47.1,111148.61995753716
+MI (Mid-level),Data Scientist,71982,United Kingdom,47.1,152828.025477707
+MI (Mid-level),Data Scientist,45807,United Kingdom,47.1,97254.77707006369
+MI (Mid-level),Data Engineer,65949,Greece,33.2,198641.56626506022
+MI (Mid-level),Data Engineer,49461,Greece,33.2,148978.9156626506
+MI (Mid-level),Data Engineer,58894,United Kingdom,47.1,125040.33970276007
+SE (Senior-level),Data Scientist,260000,United States,56.6,459363.95759717317
+SE (Senior-level),Data Science Engineer,60000,Mexico,28.4,211267.60563380286
+MI (Mid-level),Data Engineer,63900,United States,56.6,112897.52650176678
+MI (Mid-level),Machine Learning Scientist,160000,United States,56.6,282685.51236749114
+MI (Mid-level),Machine Learning Scientist,112300,United States,56.6,198409.89399293286
+MI (Mid-level),Data Science Manager,241000,United States,56.6,425795.05300353357
+MI (Mid-level),Data Science Manager,159000,United States,56.6,280918.72791519435
+SE (Senior-level),Data Scientist,80000,United States,56.6,141342.75618374557
+MI (Mid-level),Data Engineer,82900,United States,56.6,146466.43109540635
+SE (Senior-level),Data Engineer,100800,United States,56.6,178091.87279151942
+MI (Mid-level),Data Engineer,49461,Spain,35.6,138935.39325842695
+SE (Senior-level),Data Scientist,140400,United States,56.6,248056.53710247346
+MI (Mid-level),Data Analyst,39263,United Kingdom,47.1,83360.93418259024
+MI (Mid-level),Data Analyst,43966,Spain,35.6,123500
+MI (Mid-level),Data Analyst,32974,Spain,35.6,92623.59550561797
+MI (Mid-level),Data Engineer,87932,Spain,35.6,247000
+MI (Mid-level),Data Engineer,76940,Spain,35.6,216123.59550561797
+MI (Mid-level),Data Engineer,104702,United Kingdom,47.1,222297.23991507431
+MI (Mid-level),Data Engineer,91614,United Kingdom,47.1,194509.55414012738
+MI (Mid-level),Data Engineer,65949,Spain,35.6,185250
+MI (Mid-level),Data Engineer,87932,Greece,33.2,264855.421686747
+MI (Mid-level),Data Analyst,43966,Greece,33.2,132427.7108433735
+MI (Mid-level),Data Analyst,32974,Greece,33.2,99319.27710843371
+MI (Mid-level),Data Engineer,76940,Greece,33.2,231746.9879518072
+SE (Senior-level),Data Engineer,180000,United States,56.6,318021.2014134276
+EN (Entry-level),ML Engineer,21983,Portugal,35,62808.57142857143
+SE (Senior-level),Data Engineer,80000,United States,56.6,141342.75618374557
+MI (Mid-level),Machine Learning Developer,78791,Canada,49.6,158852.82258064515
+EX (Executive-level),Director of Data Science,196979,Canada,49.6,397135.0806451613
+MI (Mid-level),Machine Learning Engineer,120000,United States,56.6,212014.1342756184
+EN (Entry-level),Computer Vision Engineer,125000,United States,56.6,220848.05653710244
+MI (Mid-level),NLP Engineer,37236,United States,56.6,65787.98586572437
+SE (Senior-level),Data Engineer,105000,United States,56.6,185512.36749116608
+SE (Senior-level),Lead Machine Learning Engineer,87932,Germany,44,199845.45454545456
+MI (Mid-level),Business Data Analyst,18442,India,13.7,134613.1386861314
+MI (Mid-level),Data Scientist,31615,India,13.7,230766.42335766423
+MI (Mid-level),Machine Learning Infrastructure Engineer,58255,Portugal,35,166442.85714285713
+EN (Entry-level),Financial Data Analyst,100000,United States,56.6,176678.445229682
+MI (Mid-level),Data Engineer,54957,Germany,44,124902.27272727272
+EN (Entry-level),Data Scientist,18442,India,13.7,134613.1386861314
+SE (Senior-level),Principal Data Scientist,162674,Germany,44,369713.63636363635
+EN (Entry-level),Data Engineer,120000,United States,56.6,212014.1342756184
+SE (Senior-level),Research Scientist,144000,United States,56.6,254416.96113074204
+SE (Senior-level),Data Scientist,104890,United States,56.6,185318.02120141342
+SE (Senior-level),Data Engineer,100000,United States,56.6,176678.445229682
+SE (Senior-level),Data Scientist,140000,United States,56.6,247349.82332155478
+MI (Mid-level),Data Analyst,50000,United States,56.6,88339.222614841
+SE (Senior-level),Data Scientist,220000,United States,56.6,388692.5795053004
+MI (Mid-level),Data Scientist,183228,United Kingdom,47.1,389019.10828025476
+MI (Mid-level),Data Scientist,91614,United Kingdom,47.1,194509.55414012738
+SE (Senior-level),Data Scientist,185100,United States,56.6,327031.80212014134
+SE (Senior-level),Machine Learning Engineer,220000,United States,56.6,388692.5795053004
+MI (Mid-level),Data Scientist,200000,United States,56.6,353356.890459364
+MI (Mid-level),Data Scientist,120000,United States,56.6,212014.1342756184
+SE (Senior-level),Machine Learning Engineer,120000,United Arab Emirates,48.9,245398.773006135
+SE (Senior-level),Machine Learning Engineer,65000,United Arab Emirates,48.9,132924.33537832313
+EX (Executive-level),Data Engineer,324000,United States,56.6,572438.1625441696
+EX (Executive-level),Data Engineer,216000,United States,56.6,381625.44169611303
+SE (Senior-level),Data Engineer,210000,United States,56.6,371024.73498233216
+SE (Senior-level),Machine Learning Engineer,120000,United States,56.6,212014.1342756184
+SE (Senior-level),Data Scientist,230000,United States,56.6,406360.42402826855
+EN (Entry-level),Data Scientist,100000,Algeria,16.9,591715.976331361
+MI (Mid-level),Data Scientist,100000,United States,56.6,176678.445229682
+EN (Entry-level),Applied Machine Learning Scientist,31875,Czech Republic,33.3,95720.72072072072
+SE (Senior-level),Head of Data,200000,United States,56.6,353356.890459364
+MI (Mid-level),Principal Data Analyst,75000,Canada,49.6,151209.67741935482
+MI (Mid-level),Data Scientist,35590,Poland,29.5,120644.06779661016
+SE (Senior-level),Machine Learning Developer,78791,Canada,49.6,158852.82258064515
+SE (Senior-level),Data Scientist,100000,United States,56.6,176678.445229682
+MI (Mid-level),Machine Learning Scientist,153000,United States,56.6,270318.0212014134
+EN (Entry-level),Data Engineer,58035,Germany,44,131897.72727272726
+SE (Senior-level),Research Scientist,93427,France,43.2,216266.2037037037
+EN (Entry-level),Data Scientist,52396,Canada,49.6,105637.09677419353
+SE (Senior-level),Machine Learning Engineer,62651,Netherlands,48.9,128120.65439672802
+MI (Mid-level),Head of Data,32974,Estonia,34.2,96415.20467836257
+EN (Entry-level),Data Scientist,40000,Malaysia,19.3,207253.8860103627
+MI (Mid-level),Machine Learning Engineer,87425,Australia,52.5,166523.80952380953
+EN (Entry-level),Data Scientist,86703,Australia,52.5,165148.57142857142
+MI (Mid-level),Applied Machine Learning Scientist,75000,United States,56.6,132508.8339222615
+MI (Mid-level),Research Scientist,64849,Austria,44.7,145076.06263982103
+EN (Entry-level),Research Scientist,120000,United States,56.6,212014.1342756184
+MI (Mid-level),Applied Data Scientist,157000,United States,56.6,277385.1590106007
+EN (Entry-level),Computer Vision Software Engineer,150000,Australia,52.5,285714.28571428574
+MI (Mid-level),Business Data Analyst,70912,Canada,49.6,142967.74193548388
+EN (Entry-level),Data Engineer,65000,United States,56.6,114840.98939929329
+SE (Senior-level),Machine Learning Engineer,71444,Ireland,53.8,132795.53903345726
+EN (Entry-level),Data Analytics Engineer,20000,Pakistan,11.1,180180.1801801802
+MI (Mid-level),Data Scientist,48000,United States,56.6,84805.65371024735
+SE (Senior-level),Data Science Manager,152500,United States,56.6,269434.628975265
+MI (Mid-level),Data Engineer,68147,France,43.2,157747.68518518517
+MI (Mid-level),Data Scientist,122346,Switzerland,74.9,163345.79439252336
+SE (Senior-level),Applied Data Scientist,380000,United States,56.6,671378.0918727915
+MI (Mid-level),Data Scientist,69336,Canada,49.6,139790.32258064515
+EN (Entry-level),Computer Vision Engineer,10000,Luxembourg,51.9,19267.82273603083
+MI (Mid-level),Data Analyst,20000,Greece,33.2,60240.96385542168
+SE (Senior-level),Data Analytics Lead,405000,United States,56.6,715547.7031802121
+MI (Mid-level),Data Scientist,135000,United States,56.6,238515.90106007067
+SE (Senior-level),Applied Data Scientist,177000,United States,56.6,312720.8480565371
+MI (Mid-level),Data Scientist,78000,United States,56.6,137809.18727915193
+SE (Senior-level),Data Analyst,100000,United States,56.6,176678.445229682
+MI (Mid-level),Data Analyst,85000,Canada,49.6,171370.96774193548
+MI (Mid-level),Data Analyst,75000,Canada,49.6,151209.67741935482
+SE (Senior-level),Machine Learning Engineer,214000,United States,56.6,378091.87279151945
+SE (Senior-level),Machine Learning Engineer,192600,United States,56.6,340282.68551236746
+SE (Senior-level),Data Architect,266400,United States,56.6,470671.3780918728
+SE (Senior-level),Data Architect,213120,United States,56.6,376537.1024734982
+MI (Mid-level),Data Scientist,141300,United States,56.6,249646.64310954063
+MI (Mid-level),Data Scientist,102100,United States,56.6,180388.6925795053
+MI (Mid-level),Data Engineer,206699,United States,56.6,365192.5795053004
+MI (Mid-level),Data Engineer,99100,United States,56.6,175088.33922261483
+SE (Senior-level),Data Engineer,130000,United States,56.6,229681.97879858658
+SE (Senior-level),Data Engineer,110500,United States,56.6,195229.6819787986
+SE (Senior-level),Data Analyst,99050,United States,56.6,175000
+SE (Senior-level),Data Scientist,205300,United States,56.6,362720.8480565371
+SE (Senior-level),Data Scientist,176000,United States,56.6,310954.06360424025
+SE (Senior-level),Data Scientist,144000,United States,56.6,254416.96113074204
+SE (Senior-level),Data Engineer,200100,United States,56.6,353533.56890459365
+SE (Senior-level),Data Engineer,145000,United States,56.6,256183.74558303886
+SE (Senior-level),Data Engineer,70500,United States,56.6,124558.3038869258
+SE (Senior-level),Analytics Engineer,205300,United States,56.6,362720.8480565371
+SE (Senior-level),Analytics Engineer,184700,United States,56.6,326325.0883392226
+SE (Senior-level),Data Engineer,175100,United States,56.6,309363.95759717317
+SE (Senior-level),Data Engineer,140250,United States,56.6,247791.51943462898
+SE (Senior-level),Data Analyst,116150,United States,56.6,205212.0141342756
+SE (Senior-level),Data Engineer,54000,United States,56.6,95406.36042402826
+MI (Mid-level),Data Analyst,65438,United Kingdom,47.1,138934.18259023354
+SE (Senior-level),Data Scientist,210000,United States,56.6,371024.73498233216
+SE (Senior-level),Data Analyst,69000,United States,56.6,121908.12720848057
+SE (Senior-level),Data Analyst,150075,United States,56.6,265150.17667844525
+SE (Senior-level),Data Engineer,25000,United States,56.6,44169.6113074205
+SE (Senior-level),Data Analyst,126500,United States,56.6,223498.2332155477
+SE (Senior-level),Data Analyst,106260,United States,56.6,187738.51590106005
+SE (Senior-level),Data Analyst,105000,United States,56.6,185512.36749116608
+SE (Senior-level),Data Analyst,110925,United States,56.6,195980.5653710247
+MI (Mid-level),Data Analyst,45807,United Kingdom,47.1,97254.77707006369
+SE (Senior-level),Data Analyst,60000,United States,56.6,106007.0671378092
+SE (Senior-level),Data Architect,192564,United States,56.6,340219.0812720848
+SE (Senior-level),Data Architect,144854,United States,56.6,255925.79505300356
+SE (Senior-level),Data Analytics Manager,150260,United States,56.6,265477.03180212015
+SE (Senior-level),Data Analytics Manager,109280,United States,56.6,193074.20494699644
+EN (Entry-level),Data Analyst,67000,Canada,49.6,135080.6451612903
+EN (Entry-level),Data Analyst,52000,Canada,49.6,104838.70967741935
+SE (Senior-level),Data Engineer,154000,United States,56.6,272084.8056537102
+SE (Senior-level),Data Engineer,126000,United States,56.6,222614.84098939926
+SE (Senior-level),Data Analyst,129000,United States,56.6,227915.19434628976
+SE (Senior-level),Data Analyst,150000,United States,56.6,265017.667844523
+MI (Mid-level),AI Scientist,200000,United States,56.6,353356.890459364

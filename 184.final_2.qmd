@@ -1,0 +1,647 @@
+---
+title: "Stat184-Spring2025:Data Science Job Salaries"
+author: "DiegoM_XinruiL_AbdulS"
+Date: "May 6, 2025"
+format: 
+  pdf:
+    number-sections: true
+    fig-cap-location: top
+    tbl-cap-location: top
+    toc: false
+    geometry: margin=1in
+    fig-width: 11 
+    fig-height: 7.5
+---
+
+# Introduction
+
+Demand for data-science talent has surged worldwide, but raw salary figures alone can be misleading: a six-figure paycheck in one country may buy far less than the same nominal amount elsewhere. By combining reported salaries with country-level cost-of-living indices, we are able to create a purchasing-power–adjusted salary that more accurately reflects the true value of compensation for data-science professionals. This adjusted metric is a proper form of measure, allowing us to see how real earning power varies by experience and location.
+
+In this project, we explore two main research questions:
+
+1.  **How does experience level** (e.g., entry, junior, mid, senior, executive) **impact purchasing-power–adjusted salary across the top 10 highest-paying data-science roles?**\
+2.  **Which countries offer the most competitive purchasing-power–adjusted salaries for the top 5 highest-paying data-science roles?**
+
+The goal of these questions is to fill gaps in understanding how career progression and geographic context affect real compensation. The insights gained could help guide job seekers in career planning, help employers benchmark offers, and inform workforce strategy. Our overarching goal is to provide actionable, data-driven insights into global data-science salary structures and the true value of experience.
+
+# Data Provenance
+
+For this project, we used two datasets to examine how experience level influences purchasing-power–adjusted salaries in data-science roles. The datasets were sourced from publicly available repositories and combined through a structured wrangling process on RStudio to create a clean and analysis-ready table.
+
+## Primary Dataset
+
+**Source:** [Kaggle - Data Science Job Salaries](https://www.kaggle.com/datasets/ruchi798/data-science-job-salaries/data)\
+
+-   **Description:** This dataset contains salary and job-related information for data-science roles, collected from public job postings on platforms like Glassdoor, Levels.fyi, and LinkedIn. It includes the following columns:
+
+-   `work_year`: The year the salary was paid.
+
+    -   `experience_level`: The experience level in the job during the year.
+    -   `employment_type`: The type of employment contract.
+    -   `job_title`: The role worked in during the year.
+    -   `salary`: The total gross salary amount paid.
+    -   `salary_currency`: The currency of the salary paid.
+    -   `salary_in_usd`: The salary in USD (converted from the original currency).
+    -   `employee_residence`: The country of residence of the employee.
+    -   `remote_ratio`: The overall amount of work done remotely.
+    -   `company_location`: The country of the employer.
+    -   `company_size`: The size of the employer.
+    -   `job_category`: The general category of the job.
+
+The dataset contains **607 rows and 12 columns**.
+
+-   **Purpose:** Created to track salary benchmarking and trend analysis across job titles, locations, and experience levels in the data-science field.
+-   **Cases:** Each row represents a single job posting in the data-science field.
+
+## Secondary Dataset
+
+-   **Source:** [Kaggle - Cost of Living Index by Country (Numbeo, 2024)](https://www.kaggle.com/datasets/myrios/cost-of-living-index-by-country-by-number-2024?resource=download)\
+
+-   **Description:** This dataset provides 2024 country-level cost-of-living indices based on Numbeo data. It includes the following columns:
+
+    -   `Country`: The name of the country.
+    -   `Cost of Living Index`: An index representing the cost of living in the country.
+    -   `Rent Index`: An index representing the cost of rent in the country.
+    -   `Cost of Living Plus Rent Index`: An index representing the combined cost of living and rent.
+    -   `Groceries Index`: An index representing the cost of groceries.
+    -   `Restaurant Price Index`: An index representing the cost of dining out.
+    -   `Local Purchasing Power Index`: An index representing the local purchasing power.
+    -   `Country Code`: The ISO code of the country.
+
+    The dataset contains **142 rows and 8 columns**.
+
+-   **Purpose:** Collected to allow salary comparisons adjusted for differences in purchasing power across countries.
+
+-   **Cases:** Each row represents one country with its corresponding cost-of-living indices.
+
+## Data Wrangling
+
+To address our research questions, we merged and cleaned these sources into a single dataset:
+
+### Merging
+
+-   Matched `company_location` in the salary data to `country` in the Numbeo table.
+-   This left-join appended a `cost_of_living_index` to each salary record.
+
+### Variable Selection
+
+-   Dropped extraneous columns (e.g., company size, remote ratio, employment type).
+-   Retained only:
+    -   `job_title`
+    -   `company_location`
+    -   `experience_level`
+    -   `salary_in_usd`
+    -   `cost_of_living_index`
+    -   `adj_salary` (computed as `(salary_in_usd / cost_of_living_index) * 100`))
+
+### Filtering and Cleaning
+
+-   Removed 7 records lacking a matching cost-of-living index, yielding 600 complete cases.
+-   Ensured no missing values in key fields (`experience_level`, `salary_in_usd`, `adj_salary`).
+
+## Final Dataset
+
+-   **Description:** A curated table of 600 job postings, each with raw and cost-of-living–adjusted salaries plus experience and location metadata.
+-   **Purpose:** Enables precise analysis of how experience level relates to true earning power across global data-science roles.
+-   **Cases:** Each row corresponds to one data-science job listing, with columns capturing both unadjusted and purchasing-power–adjusted compensation metrics.
+
+By merging, selecting, and filtering these sources, we produced a reliable, focused dataset perfectly aligned with our project goals.
+
+# FAIR & CARE Principles
+
+-   **Findable (FAIR):**
+
+    -   Hosted on Kaggle with clear titles, stable URLs, and detailed metadata (author, date, column definitions).
+    -   Unique identifiers (`work_year`, `Country`) allow for precise search and cross-referencing.
+
+-   **Accessible (FAIR):**
+
+    -   Data available as easy to download CSV via Kaggle web interface or API—no paywalls or special permissions.
+    -   Machine-readable format works seamlessly in R, Python, Excel, and other tools.
+
+-   **Interoperable (FAIR):**
+
+    -   Uniform CSV structure with standardized headers and encoding.
+    -   Uniform and complete variable names (e.g. matching `company_location` ↔ `Country`, consistent `experience_level` codes) ensure easy integration.
+
+-   **Reusable (FAIR):**
+
+    -   Both datasets carry clear licensing and provenance on Kaggle.
+    -   Original fields preserved alongside derived `adj_salary`, with all transformation steps documented in the code appendix for full traceability and record.
+
+-   **Collective Benefit (CARE):**
+
+    -   Empowers and educates data-science professionals and employers by bringing to light true, purchasing-power–adjusted compensation.
+    -   Code and results shared openly to create room for further research on global salary equity.
+
+-   **Authority to Control (CARE):**
+
+    -   Complies with Kaggle’s terms of use and dataset licenses.
+    -   Uses only aggregated job-posting and country-level indices, no personal or sensitive records involved.
+
+-   **Responsibility (CARE):**
+
+    -   Documented data cleaning: only 7 of 607 rows (\<2%) dropped for missing cost-of-living matches.
+    -   Every merge, filter, and computation step is logged and reproducible via published code.
+
+-   **Ethics (CARE):**
+
+    -   Recognizes limitations of cost-of-living indices (e.g., regional variation) and aims to avoid overgeneralization.
+    -   Frames interpretations to prevent building onto geographic or socioeconomic biases.
+
+    ```{r}
+    #| echo: false
+    #| warning: false
+    #| message: false
+
+    # Load dplyr to perform data wrangling operations and readr to obtain the csv files 
+    library(dplyr)
+    library(readr)
+
+    # Obtain ds_salaries dataset from your directory 
+    ds_salaries <- read_csv("ds_salaries.csv")
+    # If you guys would like to run this, change the directory accordingly
+
+    # Obtain supplementary dataset from your directory 
+    supplementary_data <- read_csv("Cost_of_Living_Index_by_Country_2024.csv")
+    # If you guys would like to run this, change the directory accordingly
+
+    # Clean data and select necessary columns from the main dataset
+    main_clean <- ds_salaries %>%
+      select(
+        experience_level,   
+        job_title,          
+        salary_in_usd,
+        company_location
+      ) %>%
+      # Remove missing values in rows
+      filter(                                           
+        !is.na(experience_level),   
+        !is.na(job_title),        
+        !is.na(salary_in_usd),
+        !is.na(company_location)  
+      ) %>%
+      distinct() %>% 
+      # Remove duplicate rows
+      mutate( 
+        # Rename experience levels for clarity
+        experience_level = recode(experience_level,     
+                                  "EN" = "EN (Entry-level)",
+                                  "MI" = "MI (Mid-level)",
+                                  "SE" = "SE (Senior-level)",
+                                  "EX" = "EX (Executive-level)")
+      )
+
+    # Clean data and select necessary columns from the supplementary dataset
+    supplementary_clean <- supplementary_data %>%
+      select(
+        Country, 
+        `Cost of Living Plus Rent Index`
+      ) %>% 
+      filter(  
+        # Remove missing values in rows
+        !is.na(Country), 
+        !is.na(`Cost of Living Plus Rent Index`)
+      ) %>%
+      distinct() %>% 
+      # Remove duplicate rows
+      rename(company_location = Country,
+             cost_of_living_index = `Cost of Living Plus Rent Index`)
+
+
+    # unique(main_clean$company_location)
+    # ^ Running this gave me all the countries from the cleaned ds_salaries dataset 
+    # Then manually wrote the full names for the corresponding country in a data 
+    # frame since our supplementary dataset only had full names for the country
+    corresponding_country <- data.frame(
+      company_location = c("DE", "JP", "GB", "HN", "US", "HU", "NZ", "FR", "IN", "PK", 
+                           "CN", "GR", "AE", "NL", "MX", "CA", "AT", "NG", "ES", "PT", 
+                           "DK", "IT", "HR", "LU", "PL", "SG", "RO", "IQ", "BR", "BE", 
+                           "UA", "IL", "RU", "MT", "CL", "IR", "CO", "MD", "KE", "SI", 
+                           "CH", "VN", "AS", "TR", "CZ", "DZ", "EE", "MY", "AU", "IE"),
+      
+      country_full_name = c("Germany", "Japan", "United Kingdom", "Honduras",
+                            "United States", "Hungary", "New Zealand", "France", 
+                            "India", "Pakistan", "China", "Greece", 
+                            "United Arab Emirates", "Netherlands", "Mexico", 
+                            "Canada", "Austria", "Nigeria", "Spain", "Portugal",
+                            "Denmark", "Italy", "Croatia", "Luxembourg","Poland",
+                            "Singapore", "Romania", "Iraq", "Brazil",  "Belgium",
+                            "Ukraine", "Israel", "Russia", "Malta", "Chile", "Iran",
+                            "Colombia", "Moldova", "Kenya", "Slovenia", "Switzerland",
+                            "Vietnam", "American Samoa", "Turkey", "Czech Republic",
+                            "Algeria", "Estonia","Malaysia", "Australia", "Ireland")
+    )
+
+    # Matched the company_location from our main dataset with the country_full_name 
+    # from our supplementary dataset with the newly 
+    # created dataframe so the country names are now the full country names rather
+    # than abbreviations
+    main_clean_full_country_names <- main_clean %>%
+      left_join(
+        corresponding_country, 
+        by = "company_location"
+      ) %>%
+      mutate(
+        company_location = country_full_name
+      ) %>%
+      select(
+        -country_full_name
+      )
+
+    # Merge the datasets and calculate adjusted salary 
+    merged_table <- main_clean_full_country_names %>%
+      left_join(
+        supplementary_clean, 
+        by = "company_location"
+      ) %>%
+      mutate(
+        adj_salary = (salary_in_usd / cost_of_living_index) * 100
+      ) %>%
+      filter(                                            
+        # Remove missing values in our new columns since the main and 
+        # supplementary dataset did not share the same countries for some
+        !is.na(cost_of_living_index),
+        !is.na(adj_salary)
+      )
+
+    # Output our merged dataset to see if it is working
+    # View(merged_table)
+
+    # Save the final cleaned dataset
+    write_csv(
+      merged_table,
+      file = "merged_table_clean.csv"  # Change path accordingly
+    )
+    ```
+
+# Q1: How does work experience level impact employee salary across the top 10 highest paying job titles, when adjusted for cost of living differences across countries?
+
+## Attributes for Q1: Experience Level vs. Adjusted Salary
+
+-   **job_title** (dataset) - Role title for each posting; used to identify the top 10 highest-paying data-science roles.
+
+-   **salary_in_usd** (dataset) - Raw annual salary in USD for each job listing.
+
+-   **experience_level** (dataset) - Categorical code (`EN`, `MI`, `SE`, `EX`) indicating the required years of experience.
+
+-   **cost_of_living_index** (dataset) - Country-level index from Numbeo; used to normalize raw salaries.
+
+-   **adj_salary** (derived) - Computed as (`salary_in_usd / cost_of_living_index) * 100))` to reflect purchasing-power-adjusted earnings.
+
+-   **mean_adj_salary** (derived) - Average `adj_salary` by `experience_level`; plotted in the bar chart (fig-1).
+
+-   **summary_stats** (derived) - For each `experience_level`, we calculate:
+
+    -   **count** (n of postings)\
+    -   **min**, **Q1**, **median**, **mean**, **Q3**, **max** (distribution quantiles)\
+    -   **MAD** (median absolute deviation), **SD** (standard deviation)
+
+-   **adj_salary distribution** (derived) - Individual `adj_salary` values used in the boxplot (fig-2) to show variability by experience level.
+
+## Identify top 10 high-paying roles
+
+This table (Table 1) ranks the top 10 data-science roles by their purchasing-power–adjusted average salaries. Adjusted salaries take into account country-specific cost-of-living, presenting real earning potential from Head of Data Science (\$323 350.9) up to Data Analytics Lead (\$715 547.7).
+
+```{r}
+#| label: tbl-1
+#| tbl-cap: "Top 10 job titles with the highest average adjusted salaries"
+#| tbl-pos: "H"
+#| echo: false
+#| warning: false
+#| message: false
+
+library(kableExtra)
+
+# Identify top 10 job titles with the highest average adjusted salaries
+top10_jobs <- merged_table %>%
+  group_by(job_title) %>%
+  summarise(mean_salary = mean(adj_salary, na.rm = TRUE)) %>%
+  arrange(desc(mean_salary)) %>%
+  slice_head(n = 10)
+
+# Display the top 10 job titles
+kbl(top10_jobs, col.names = c("Job Title", "Average Adjusted Salary")) %>%
+  kable_styling(full_width = FALSE, font_size = 13, position = "center")
+
+```
+
+**Key Insights:**
+
+• **Data Analytics Lead** leads with \$715 547.7 about \$135 453 above **Principal Data Engineer** (\$580 094.2).\
+• **Technical leadership** roles (Principal Data Engineer, Head of Machine Learning) hold three of the top four spots, highlighting high demand for advanced engineering expertise.\
+• **Strategic oversight** positions (Director of Data Science \$443 494.8; Principal Data Scientist \$415 319.7) earn in the \$415k–\$444k range, reflecting a demand for management responsibilities.\
+• **Specialist and mid-management** roles (Machine Learning Scientist \$347 244.3; Data Science Manager \$330 318.4) average about \$340k, roughly \$200k below C-level compensation.\
+• The gap between the highest and lowest adjusted salaries in the top 10 is \$392 196.8, indicating heavy variation even among senior data-science positions.
+
+## Analyze mean salaries by experience level
+
+This table (Table 2) summarizes the distribution of purchasing-power–adjusted salaries across four experience tiers (entry, mid, senior, executive). For each category it reports: - **count**: number of job postings\
+- **min**/**max**: range of adjusted salaries\
+- **Q1**, **median**, **Q3**: distribution quartiles\
+- **mean**: average adjusted salary\
+- **MAD** (median absolute deviation) and **SD** (standard deviation): measures of spread\
+Together, these statistics present how variability of real earnings change with experience level.
+
+```{r}
+#| label: tbl-2
+#| tbl-cap: "summary adjusted salary by experience"
+#| tbl-pos: "H"
+#| echo: false
+#| warning: false
+#| message: false
+#| 
+# Calculate summary statistics for adjusted salary grouped by experience level
+summary_stats_table <- merged_table %>%
+  group_by(experience_level) %>%
+  summarise(
+    count = n(),                             # Total number of observations
+    min = min(adj_salary),                   # Minimum adjusted salary
+    q1 = quantile(adj_salary, 0.25),         # First quartile (Q1)
+    median = median(adj_salary),             # Median salary
+    mean = mean(adj_salary),                 # Mean salary
+    q3 = quantile(adj_salary, 0.75),         # Third quartile (Q3)
+    max = max(adj_salary),                   # Maximum adjusted salary
+    mad = mad(adj_salary),                   # Median absolute deviation
+    sd = sd(adj_salary)                      # Standard deviation
+  )
+
+# View the result
+kbl(summary_stats_table) %>%
+  kable_styling(full_width = FALSE, font_size = 8, position = "center")
+
+```
+
+## Adjust for country-specific cost of living
+
+This bar graph (Figure 1) displays the average purchasing-power–adjusted salary (USD) for each experience level—Entry (EN), Mid (MI), Senior (SE), and Executive (EX). Each bar represents the mean `adj_salary` after normalizing raw pay by the cost-of-living index.By visualizing these means side by side, the graph makes it easy to compare real earnings across career stages at a glance.
+
+```{r}
+#| label: fig-1
+#| fig-cap: "**Average Adjusted Salary by Experience Level**"
+#| fig-pos: "H"
+#| echo: false
+#| warning: false
+#| message: false
+#| 
+library(ggplot2)
+library(scales)
+
+# Plot average adjusted salary by experience level
+ggplot(summary_stats_table, aes(x = experience_level, y = mean,
+                                fill = experience_level)) +
+  geom_col() +
+  scale_fill_brewer(palette = "Set3") +
+  scale_y_continuous(labels = comma) +
+  labs(
+    x = "Experience Level",
+    y = "Adjusted Salary (USD)",
+    fill = "Experience Level"
+  ) +
+  theme_bw(base_size = 15)
+
+```
+
+**Key Insights:**
+
+• **Executive (EX)** roles lead with \$436,541 nearly 2.9× the **Entry (EN)** average of \$150,636.\
+• **Senior (SE)** professionals earn \$260,317 on average about \$69,813 more than **Mid (MI)** (\$190,504).\
+• **Mid (MI)** level pay (\$190,504) is roughly \$39,868 above **Entry (EN)** (\$150,636), showing consistent progression.\
+• The largest premium occurs from **Senior to Executive** (+\$176,224; 68% increase), highlighting a significant jump at the highest tier.
+
+## Visualize salary progression with experience
+
+This boxplot (Figure 2) shows the distribution of purchasing-power–adjusted salaries (USD) across four experience levels—Entry (EN), Mid (MI), Senior (SE), and Executive (EX). Each box spans the interquartile range (Q1–Q3) with the median marked inside; whiskers extend to the most extreme non-outlier values and dots indicate outliers. It displays the median earnings alongside the spread of adjusted salaries for each experience tier.
+
+```{r}
+#| label: fig-2
+#| fig-cap: "**Distribution of Adjusted Salaries by Experience Level**"
+#| fig-pos: "H"
+#| echo: false
+#| warning: false
+#| message: false
+#| 
+# Plot distribution of adjusted salaries using a boxplot
+ggplot(merged_table, aes(x = experience_level, y = adj_salary,
+                         fill = experience_level)) +
+  geom_boxplot() +
+  scale_fill_brewer(palette = "Set3") +
+  scale_y_continuous(labels = comma) + 
+  labs(
+    x = "Experience Level",
+    y = "Adjusted Salary (USD)",
+    fill = "Experience Level"
+  ) +
+  theme_bw(base_size = 15)
+
+```
+
+**Key Insights:**
+
+• **Executive (EX)** roles have the highest median (\~\$430 k) and the largest IQR (roughly \$280 k–\$550 k), with multiple outliers exceeding \$900 k.\
+• **Senior (SE)** salaries center around a median of \$260 k, with an IQR of about \$200 k–\$320 k, showing moderate spread and a few high outliers.\
+• **Mid (MI)** level pay has a median near \$190 k and IQR between \$150 k and \$250 k, indicating tighter clustering than Senior.\
+• **Entry (EN)** roles exhibit the lowest median (\~\$133 k) and the narrowest IQR (\~\$94 k–\$177 k), with fewer and smaller outliers.\
+• Variability in adjusted salary grows with experience level, reflecting greater dispersion—and risk/reward—at senior and executive tiers.
+
+## Q1 Narrative: Experience Level vs. Adjusted Salary
+
+After normalizing salaries for cost of living, we see a clear stepwise increase: Entry roles average \~\$150k, Mid \~\$190k, Senior \~\$260k, and Executive \~\$430k (Fig. 1). This shows us how compensation rises with experience.
+
+The boxplot (Fig. 2) reveals that Entry and Mid salaries cluster tightly, whereas Senior and Executive tiers have larger interquartile ranges and high outliers, showing greater variability—and potential upside—at higher levels.
+
+These patterns help data scientists set realistic career expectations and enable employers to benchmark competitive offers by experience.
+
+# Q2: Which countries offer the most competitive salaries for the top 5 highest paying job titles, after adjusting for cost of living differences? Filter to top 5 roles
+
+4.2 Attributes for Q2: Competitive Salaries by Country for Top 5 Roles
+
+-   **job_title** (dataset) - Role title for each posting; used to identify and filter the top 5 highest-paying data-science roles.
+
+-   **salary_in_usd** (dataset) - Reported annual salary in USD; aggregated by `job_title` to compute raw averages.
+
+-   **mean_salary** (derived) - Average `salary_in_usd` by `job_title`; determines which roles make the top 5 list (tbl-3).
+
+-   **adj_salary** (derived) - Computed as `salary_in_usd / (cost_of_living_index / 100)` to reflect purchasing-power-adjusted earnings.
+
+-   **company_location** (dataset) - Employer’s country; groups records for country-level salary comparisons.
+
+-   **avg_adj_salary** (derived) - Mean `adj_salary` by `company_location` for postings in the top 5 roles; visualized in fig-3.
+
+-   **avg_adj_salary_per_job** (derived) - For each of the top 5 `job_title`s, average `adj_salary` by country; used to build the “Top 10 Countries” table (tbl-4).
+
+
+
+This table (Table 3) ranks the top five data-science roles by their purchasing-power–adjusted average salaries, making it easy to compare real compensation across these positions.
+
+```{r}
+#| label: tbl-3
+#| tbl-cap: "**Top 5 job titles by average adjusted salary**"
+#| tbl-pos: "H"
+#| echo: false
+#| warning: false
+#| message: false
+#| 
+# Identify top 5 job titles by average adjusted salary
+top5_jobs <- merged_table %>%
+  group_by(job_title) %>%
+  summarise(mean_salary = mean(adj_salary, na.rm = TRUE)) %>%
+  arrange(desc(mean_salary)) %>%
+  slice_head(n = 5)
+
+# Print the table
+kbl(top5_jobs, col.names = c("Job Title", "Average Adjusted Salary")) %>%
+  kable_styling(full_width = FALSE, font_size = 13, position = "center")
+
+```
+
+## Calculate adjusted salaries per country
+
+This bar graph (Figure 3) displays the average purchasing-power–adjusted salary (USD) by country for the top five highest-paying data-science roles. Each bar shows the mean `adj_salary` across those roles aggregated at the country level.
+
+```{r}
+#| label: fig-3
+#| fig-cap: "**Average Adjusted Salary by Country (Top 5 Job Titles)**"
+#| fig-pos: "H"
+#| echo: false
+#| warning: false
+#| message: false
+#| 
+library(ggplot2)
+
+# Compute average adjusted salary by country for top 5 job titles
+top5_data <- merged_table %>%
+  filter(job_title %in% top5_jobs$job_title)
+
+country_salary_avg <- top5_data %>%
+  group_by(company_location) %>%
+  summarise(avg_adj_salary = mean(adj_salary, na.rm = TRUE)) %>%
+  arrange(desc(avg_adj_salary))
+
+# Bar plot of average adjusted salary by country
+ggplot(country_salary_avg, aes(x = reorder(company_location, avg_adj_salary),
+                               y = avg_adj_salary,
+                              fill = company_location)) +
+  geom_col() +
+  scale_fill_brewer(palette = "Set3") +
+  coord_flip() +
+  scale_y_continuous(labels = comma) +
+  labs(
+    x = "Country",
+    y = "Adjusted Salary (USD)",
+    fill = "Company Location"
+  ) +
+  theme_bw(base_size = 15)
+
+```
+
+**Key Insights:**
+
+• **Russia** leads with an average adjusted salary of about \$1,050,000—nearly double **India** (\~\$550,000).\
+• **India** (\~\$550,000) slightly outpaces the **United States** (\~\$480,000), reflecting strong real pay in key emerging markets.\
+• **United States** (\~\$480,000) ranks third, confirming its competitive compensation after cost-of-living adjustment.\
+• **Slovenia** averages around \$300,000, roughly \$180,000 below the U.S., showing mid-tier market strength.\
+• **Estonia** (\~\$85,000) sits lowest among these top markets, highlighting substantial geographic disparity.
+
+## Rank and visualize salary competitiveness
+
+This table (Table 4) shows the single highest-paying country for each of the top data-science roles, based on mean cost-of-living–adjusted salary. For each role, we grouped by `job_title` and `company_location`, calculated average `adj_salary`, and then selected the peak market. By highlighting these role-specific hotspots, professionals and recruiters can focus on the markets with the greatest real earning potential.
+
+```{r}
+#| label: tbl-4
+#| tbl-cap: "**Top 10 Countries by Adjusted Salary for Each Top-Paying Job**"
+#| tbl-pos: "H"
+#| echo: false
+#| warning: false
+#| message: false
+
+library(dplyr)
+library(knitr)
+library(kableExtra)
+
+# Create a table showing top 10 countries by adjusted salary for each of the top 5 job titles
+top10_per_job <- top5_data %>%
+  group_by(job_title, company_location) %>%
+  summarise(avg_adj_salary = mean(adj_salary, na.rm = TRUE)) %>%
+  arrange(job_title, desc(avg_adj_salary)) %>%
+  group_by(job_title) %>%
+  slice_head(n = 10)
+
+# Print nicely formatted table
+kbl(top10_per_job, col.names = c("Job Title", "Country", "Average Adjusted Salary")) %>%
+  kable_styling(full_width = FALSE, font_size = 13, position = "center")
+
+```
+
+**Key Insights:**
+
+• **Data Analytics Lead** sees its peak adjusted pay in the United States (\$715,547.7).\
+• **Financial Data Analyst** also tops out in the United States (\$485,867.7).\
+• **Principal Data Engineer** commands \$580,094.2 in the United States.\
+• **Head of Machine Learning** earns most in India (\$576,927.0).\
+• **Head of Data** varies widely: Russia leads at \$1,100,478.5—nearly 3× its U.S. level (\$384,275.6)—followed by Slovenia (\$294,667.6) and Estonia (\$96,415.2).
+
+
+## Choropleth Map
+
+This choropleth map (Figure 4) visualizes global competitiveness in purchasing-power–adjusted pay for the top five data-science roles. We joined country-level mean `adj_salary` to an sf world map, then shaded each nation using a “plasma” palette (bright yellow = highest pay, dark purple = lowest). Grey countries indicate no data for these roles.
+
+```{r}
+#| label: fig-4
+#| fig-cap: "**Global Adjusted Salary Competitiveness (Top 5 Job Titles)**"
+#| fig-pos: "H"
+#| echo: false
+#| warning: false
+#| message: false
+
+library(rnaturalearth)
+library(rnaturalearthdata)
+library(sf)
+
+# Prepare world map data
+world <- ne_countries(scale = "medium", returnclass = "sf")
+
+# Merge map with salary data
+map_data <- country_salary_avg %>%
+  rename(name = company_location)
+
+world_salary <- left_join(world, map_data, by = "name")
+
+# Plot world map
+ggplot(data = world_salary) +
+  geom_sf(aes(fill = avg_adj_salary)) +
+  scale_fill_viridis_c(option = "plasma", na.value = "gray90") +
+  labs(
+    fill = "Adj. Salary (USD)"
+  ) +
+  theme_bw()
+
+```
+**Key Insights:**
+
+• **Russia** stands out in bright yellow, with mean adjusted salaries above \$1.1 million—far exceeding all other markets.\
+• **India** appears as the next-highest market (deep orange), averaging around \$550 000 in real pay.\
+• **United States** (medium orange) offers roughly \$480 000, confirming its continued competitiveness after cost-of-living adjustment.\
+• **Slovenia** (paler purple) and **Estonia** (deep purple) show more modest averages near \$300 000 and \$85 000, respectively, highlighting regional variance. • Large areas in gray—Africa, South America, parts of Asia—lack data for these top roles, highlighting that our analysis focuses on key hiring areas.
+
+
+# Q2 Narrative: Competitive Salaries by Country for Top Roles
+
+Table 3 shows the top five roles by adjusted pay—Data Analytics Lead ($715 548), Principal Data Engineer ($580 094),
+Head of Machine Learning ($576 927), Financial Data Analyst ($485 868), and Head of Data ($452 023).
+
+Figure 3 ranks countries by mean adjusted salary for these roles: Russia leads at ~$1.05 M,
+India at ~$550 K, the United States at ~$480 K, Slovenia at ~$300 K, and Estonia at ~$85 K.
+
+Table 4 then drills down by role: three roles (Data Analytics Lead, Principal Data Engineer,
+Financial Data Analyst) peak in the U.S., Head of Machine Learning peaks in India,
+and Head of Data peaks in Russia.
+
+The world map (Figure 4) highlights these regional pay hotspots—gray areas mark markets
+without top-role data—helping professionals and recruiters focus on locations with the greatest real earning potential.
+
+
+
+```{r codeAppend, ref.label=knitr::all_labels(), echo=TRUE, eval=FALSE}
+
+```

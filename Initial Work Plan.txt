@@ -1,0 +1,92 @@
+---- Stats 184 Final Project: Data Science Salaries Analysis ----
+
+
+--- Project Overview Plan ---
+
+This project explores global data science salaries using two datasets:
+
+- Primary Dataset: [Data Science Job Salaries (Kaggle)](https://www.kaggle.com/datasets/ruchi798/data-science-job-salaries)
+- Supplementary Dataset: [Cost of Living Index (2024)](https://www.kaggle.com/datasets/myrios/cost-of-living-index-by-country-by-number-2024/data)
+
+We investigate how experience level and geography impact salaries, especially after adjusting for cost of living differences.
+
+
+--- Research Questions ---
+
+Q1: How does work experience level impact employee salary across the top 10 highest paying job titles, when adjusted for cost of living differences across countries?
+
+- Identify top 10 high-paying roles
+- Analyze mean salaries by experience level
+- Adjust for country-specific cost of living
+- Visualize salary progression with experience
+
+Q2: Which countries offer the most competitive salaries for the top 5 highest paying job titles, after adjusting for cost of living differences?**
+
+- Filter to top 5 roles
+- Calculate adjusted salaries per country
+- Rank and visualize salary competitiveness
+
+
+
+--- Project Needs ---
+
+-- Datasets --
+- Main: `ds_salaries.csv`
+- Supplement: `cost_of_living_index.csv`
+
+-- Tools & Libraries --
+- R
+- Libraries: `tidyverse`, `ggplot2`, `dplyr`, `janitor`, `readr`, `scales`, `lubridate`, `knitr`
+
+-- Required Outputs --
+- At least 1 non-raw data table
+- At least 1 meaningful plot
+- Clearly labeled, captioned, and referenced visuals
+
+
+
+--- Instructions & Workflow ---
+
+-- Step 1: Data Preparation --
+- Load both datasets into R
+- Clean data: remove nulls, fix country mismatches, standardize columns
+- Join datasets using country as key
+- Create new column:  
+  `adj_salary = salary_in_usd / cost_of_living_index`
+
+
+
+-- Step 2: RQ1 Analysis – Experience vs Salary --
+- Identify top 10 job titles by average **raw** salary
+- Group by `experience_level`, compute:
+  - Mean, min, Q1, median, Q3, max for **adjusted salary**
+- Create:
+  - **Bar chart** of adjusted salary by experience level
+  - **Box plot** of salary distributions
+  - **Summary table** of salary statistics by level
+
+
+
+-- Step 3: RQ2 Analysis – Countries with Competitive Salaries --
+- Focus on top 5 high-paying job titles
+- Group by `company_location`, compute mean **adjusted salary**
+- Create:
+  - **Bar chart** of country comparisons
+  - **Table** of top 10 countries per role
+  - (Optional) **Map** of global salary competitiveness
+
+
+
+-- Step 4: Final Report (Quarto PDF) --
+Create a `.qmd` file with:
+
+- Title, Authors, Date
+- Introduction & Research Questions
+- Data Provenance: where/why/how data was collected
+- Data Cleaning Summary
+- Visualizations with explanations
+- Key Insights (bulleted)
+- FAIR/CARE Principles explanation
+- Code Appendix:
+  ```{r codeAppend, ref.label=knitr::all_labels(), echo=TRUE, eval=FALSE}
+
